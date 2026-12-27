@@ -7,6 +7,8 @@ _A curated, hand-checked list of free tiers and generous plans for developers._
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#-contributing)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](#-license)
 
+**[🌐 Visit the landing page](https://justkidding67.github.io/Free-for-Developers/)**
+
 `free-dev-resources` 🌟 `free-for-developers` 📋 `free-services` 🔖 `dev-freebies` 📚
 `free-developer-tools` 🛠️ `free-tier` 🎁 `open-source` 💜 `free-learning` 🎓
 
