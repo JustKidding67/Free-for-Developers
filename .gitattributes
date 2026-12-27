@@ -6,9 +6,10 @@
 *.jpg binary
 *.gif binary
 
-# Keep docs and the landing page out of language stats
+# Keep docs out of language stats, but show HTML
 *.md linguist-documentation
-*.html linguist-documentation
+*.html linguist-detectable=true
+.github/* linguist-vendored
 
 # Leave repo meta out of release archives
 .gitattributes export-ignore
