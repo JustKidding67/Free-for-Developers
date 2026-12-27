@@ -1,10 +1,15 @@
-# Normalize line endings on commit
-* text=auto
+# Shared by Awesome-X, Build-your-own-X and Free-for-Developers
+* text=auto eol=lf
 
-# Explicit LF for shell scripts
-*.sh text eol=lf
+# Images are binary
+*.png binary
+*.jpg binary
+*.gif binary
 
-# Exclude repo meta from release exports
+# Keep docs and the landing page out of language stats
+*.md linguist-documentation
+*.html linguist-documentation
+
+# Leave repo meta out of release archives
 .gitattributes export-ignore
-CONTRIBUTING.md export-ignore
 .github export-ignore
